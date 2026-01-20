@@ -1,0 +1,15 @@
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\bin\Debug\net7.0\26zadanie2Pavl.exe
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\bin\Debug\net7.0\26zadanie2Pavl.deps.json
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\bin\Debug\net7.0\26zadanie2Pavl.runtimeconfig.json
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\bin\Debug\net7.0\26zadanie2Pavl.dll
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\bin\Debug\net7.0\26zadanie2Pavl.pdb
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\26zadanie2Pavl.csproj.AssemblyReference.cache
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\26zadanie2Pavl.GeneratedMSBuildEditorConfig.editorconfig
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\26zadanie2Pavl.AssemblyInfoInputs.cache
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\26zadanie2Pavl.AssemblyInfo.cs
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\26zadanie2Pavl.csproj.CoreCompileInputs.cache
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\26zadanie2Pavl.dll
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\refint\26zadanie2Pavl.dll
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\26zadanie2Pavl.pdb
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\26zadanie2Pavl.genruntimeconfig.cache
+Z:\2025-2026\3 курс\33ИС\Андоскин Павлюхин\макан\Paokin1\26zadanie2Pavl\26zadanie2Pavl\obj\Debug\net7.0\ref\26zadanie2Pavl.dll
